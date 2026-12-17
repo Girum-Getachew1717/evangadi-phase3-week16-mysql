@@ -1,0 +1,18 @@
+{
+  "name": "databasepractice",
+  "version": "1.0.0",
+  "description": "Week 16 Question 1: connect Node.js to MySQL",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.3",
+    "mysql2": "^3.24.4"
+  }
+}
